@@ -1,0 +1,566 @@
+{
+  "name": "Malta",
+  "slug": "malta",
+  "iso2": "MT",
+  "accent": "#CF142B",
+  "capital": "Valletta",
+  "officialName": "Republic of Malta",
+  "tagline": "Valletta desks for the Ministry for Health and Active Ageing and Identity Malta",
+  "population": "≈540,000",
+  "departmentsOnline": 8,
+  "languages": [
+    "Maltese",
+    "English"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Mater Dei and primary-care steps written for Health and Active Ageing",
+    "Identity Malta questions pointed at Home Affairs",
+    "Local-council routing for Valletta, Birkirkara, and Victoria"
+  ],
+  "priorityServices": [
+    "health-active-ageing",
+    "education-sport-youth",
+    "finance",
+    "home-affairs",
+    "social-policy",
+    "agriculture-fisheries"
+  ],
+  "nationalFocus": "Sending Mater Dei, state-school, and Identity Malta files to the Valletta ministry that owns them.",
+  "geo": {
+    "levels": [
+      "Region",
+      "Local council",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "Northern Harbour",
+        "districts": [
+          {
+            "name": "Birkirkara",
+            "areas": [
+              "Birkirkara",
+              "Fleur-de-Lys",
+              "Swatar"
+            ]
+          },
+          {
+            "name": "Sliema",
+            "areas": [
+              "Sliema",
+              "Tigné",
+              "Qui-si-Sana"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Southern Harbour",
+        "districts": [
+          {
+            "name": "Valletta",
+            "areas": [
+              "Republic Street",
+              "St Elmo",
+              "Marsamxett"
+            ]
+          },
+          {
+            "name": "Cospicua",
+            "areas": [
+              "Cospicua",
+              "Dock 1",
+              "Fortini"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "South Eastern",
+        "districts": [
+          {
+            "name": "Marsaskala",
+            "areas": [
+              "Marsaskala",
+              "St Thomas Bay",
+              "Żonqor"
+            ]
+          },
+          {
+            "name": "Żejtun",
+            "areas": [
+              "Żejtun",
+              "Bir id-Deheb",
+              "Bulebel"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Western",
+        "districts": [
+          {
+            "name": "Rabat",
+            "areas": [
+              "Rabat",
+              "Baħrija",
+              "Tal-Virtù"
+            ]
+          },
+          {
+            "name": "Attard",
+            "areas": [
+              "Attard",
+              "Misraħ Kola",
+              "Ta' Qali edge"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Northern Region",
+        "districts": [
+          {
+            "name": "Mellieħa",
+            "areas": [
+              "Mellieħa",
+              "Għadira",
+              "Manikata"
+            ]
+          },
+          {
+            "name": "Mosta",
+            "areas": [
+              "Mosta",
+              "Bidnija",
+              "Santa Margerita"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gozo and Comino",
+        "districts": [
+          {
+            "name": "Victoria",
+            "areas": [
+              "Victoria",
+              "Citadel",
+              "Savina"
+            ]
+          },
+          {
+            "name": "Xagħra",
+            "areas": [
+              "Xagħra",
+              "Ramla",
+              "Ġgantija"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state. The prime minister leads the Cabinet and must command the House of Representatives.",
+  "executive": "President Myriam Spiteri Debono is head of state. Prime Minister Robert Abela leads the Cabinet. Verified 2 December 2026.",
+  "repoDescription": "Malta citizen desk for Prime Minister Robert Abela's Cabinet, the Ministry for Health and Active Ageing, and Identity Malta.",
+  "sources": [
+    "https://www.gov.mt/",
+    "https://en.wikipedia.org/wiki/Government_of_Malta"
+  ],
+  "ministries": [
+    {
+      "slug": "health-active-ageing",
+      "name": "Ministry for Health and Active Ageing",
+      "icon": "Stethoscope",
+      "description": "Health and Active Ageing runs Mater Dei Hospital, health centers, and the pharmacy of your choice scheme.",
+      "services": [
+        {
+          "name": "Health center appointment",
+          "description": "A patient books a government health center Residents of Malta file this with Ministry for Health and Active Ageing."
+        },
+        {
+          "name": "Pharmacy of your choice",
+          "description": "A patient registers for the Pharmacy of Your Choice scheme Residents of Malta file this with Ministry for Health and Active Ageing."
+        },
+        {
+          "name": "Mater Dei referral",
+          "description": "A health center refers a patient to Mater Dei Residents of Malta file this with Ministry for Health and Active Ageing."
+        }
+      ],
+      "commonIssues": [
+        "In Malta, which counter accepts Health center appointment when the applicant lives outside the main city",
+        "A Pharmacy of your choice file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Mater Dei referral after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Health center appointment packet, matching the civil identity record.",
+        "Scan Pharmacy of your choice supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Health center appointment",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A patient books a government health center Residents of Malta file this with Ministry for Health and Active Ageing."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Health center appointment form must match the identity document Malta already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Health center appointment at Ministry for Health and Active Ageing and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-sport-youth",
+      "name": "Ministry for Education, Sport, Youth, Research and Innovation",
+      "icon": "GraduationCap",
+      "description": "This ministry runs state schools, MATSEC examinations, and higher-education policy.",
+      "services": [
+        {
+          "name": "State school place",
+          "description": "Parents seek a place in a state school Residents of Malta file this with Ministry for Education, Sport, Youth, Research and Innovation."
+        },
+        {
+          "name": "MATSEC result",
+          "description": "A candidate requests a MATSEC result Residents of Malta file this with Ministry for Education, Sport, Youth, Research and Innovation."
+        },
+        {
+          "name": "Stipend query",
+          "description": "A student asks about a maintenance stipend Residents of Malta file this with Ministry for Education, Sport, Youth, Research and Innovation."
+        }
+      ],
+      "commonIssues": [
+        "In Malta, which counter accepts State school place when the applicant lives outside the main city",
+        "A MATSEC result file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Stipend query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the State school place packet, matching the civil identity record.",
+        "Scan MATSEC result supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "State school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a state school Residents of Malta file this with Ministry for Education, Sport, Youth, Research and Innovation."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the State school place form must match the identity document Malta already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge State school place at Ministry for Education, Sport, Youth, Research and Innovation and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry for Finance",
+      "icon": "Banknote",
+      "description": "The Ministry for Finance oversees the Commissioner for Revenue Residents of Malta use Ministry for Finance for this work.",
+      "services": [
+        {
+          "name": "Income tax return with the Commissioner for Revenue",
+          "description": "A resident files the income-tax return Residents of Malta file this with Ministry for Finance."
+        },
+        {
+          "name": "VAT number",
+          "description": "A business obtains a VAT number Residents of Malta file this with Ministry for Finance."
+        },
+        {
+          "name": "Tax compliance certificate",
+          "description": "A contractor requests a tax compliance certificate Residents of Malta file this with Ministry for Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Malta, which counter accepts Income tax return with the Commissioner for Revenue when the applicant lives outside the main city",
+        "A VAT number file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Tax compliance certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Income tax return with the Commissioner for Revenue packet, matching the civil identity record.",
+        "Scan VAT number supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Income tax return with the Commissioner for Revenue",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident files the income-tax return Residents of Malta file this with Ministry for Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Income tax return with the Commissioner for Revenue form must match the identity document Malta already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Income tax return with the Commissioner for Revenue at Ministry for Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "home-affairs",
+      "name": "Ministry for Home Affairs",
+      "icon": "Shield",
+      "description": "Home Affairs works with Identity Malta and the Malta Police Force Residents of Malta use Ministry for Home Affairs for this work.",
+      "services": [
+        {
+          "name": "Identity card",
+          "description": "Residents apply for or renew the identity card at Identity Malta Residents of Malta file this with Ministry for Home Affairs."
+        },
+        {
+          "name": "Maltese passport",
+          "description": "Citizens apply for a passport Residents of Malta file this with Ministry for Home Affairs."
+        },
+        {
+          "name": "Police conduct certificate",
+          "description": "An applicant requests a police conduct certificate Residents of Malta file this with Ministry for Home Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Malta, which counter accepts Identity card when the applicant lives outside the main city",
+        "A Maltese passport file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Police conduct certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Identity card packet, matching the civil identity record.",
+        "Scan Maltese passport supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Identity card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Residents apply for or renew the identity card at Identity Malta Residents of Malta file this with Ministry for Home Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Identity card form must match the identity document Malta already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Identity card at Ministry for Home Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social-policy",
+      "name": "Ministry for Social Policy and Children's Rights",
+      "icon": "HandHeart",
+      "description": "Social Policy and Children's Rights runs social benefits and child-protection policy.",
+      "services": [
+        {
+          "name": "Social benefit claim",
+          "description": "A person claims a social benefit Residents of Malta file this with Ministry for Social Policy and Children's Rights."
+        },
+        {
+          "name": "Children's allowance",
+          "description": "A parent updates a children's allowance Residents of Malta file this with Ministry for Social Policy and Children's Rights."
+        },
+        {
+          "name": "Child protection report",
+          "description": "A person reports a child-protection concern Residents of Malta file this with Ministry for Social Policy and Children's Rights."
+        }
+      ],
+      "commonIssues": [
+        "In Malta, which counter accepts Social benefit claim when the applicant lives outside the main city",
+        "A Children's allowance file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Child protection report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Social benefit claim packet, matching the civil identity record.",
+        "Scan Children's allowance supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Social benefit claim",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person claims a social benefit Residents of Malta file this with Ministry for Social Policy and Children's Rights."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Social benefit claim form must match the identity document Malta already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Social benefit claim at Ministry for Social Policy and Children's Rights and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture-fisheries",
+      "name": "Ministry for Agriculture, Fisheries and Animal Rights",
+      "icon": "Fish",
+      "description": "This ministry covers farming, fisheries, and animal welfare Residents of Malta use Ministry for Agriculture, Fisheries and Animal Rights for this work.",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "A farmer updates the farmer register Residents of Malta file this with Ministry for Agriculture, Fisheries and Animal Rights."
+        },
+        {
+          "name": "Fishing licence",
+          "description": "A fisher renews a fishing licence Residents of Malta file this with Ministry for Agriculture, Fisheries and Animal Rights."
+        },
+        {
+          "name": "Animal welfare complaint",
+          "description": "A person files an animal-welfare complaint Residents of Malta file this with Ministry for Agriculture, Fisheries and Animal Rights."
+        }
+      ],
+      "commonIssues": [
+        "In Malta, which counter accepts Farmer registration when the applicant lives outside the main city",
+        "A Fishing licence file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Animal welfare complaint after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Farmer registration packet, matching the civil identity record.",
+        "Scan Fishing licence supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer updates the farmer register Residents of Malta file this with Ministry for Agriculture, Fisheries and Animal Rights."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Farmer registration form must match the identity document Malta already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Farmer registration at Ministry for Agriculture, Fisheries and Animal Rights and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry for Transport, Infrastructure and Public Works",
+      "icon": "Bus",
+      "description": "Transport, Infrastructure and Public Works licenses drivers and vehicles Residents of Malta use Ministry for Transport, Infrastructure and Public Works for this work.",
+      "services": [
+        {
+          "name": "Driving licence",
+          "description": "Drivers renew a driving licence Residents of Malta file this with Ministry for Transport, Infrastructure and Public Works."
+        },
+        {
+          "name": "Vehicle road licence",
+          "description": "Owners renew a vehicle road licence Residents of Malta file this with Ministry for Transport, Infrastructure and Public Works."
+        },
+        {
+          "name": "Road works notice",
+          "description": "A council reads a road-works notice Residents of Malta file this with Ministry for Transport, Infrastructure and Public Works."
+        }
+      ],
+      "commonIssues": [
+        "In Malta, which counter accepts Driving licence when the applicant lives outside the main city",
+        "A Vehicle road licence file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Road works notice after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Driving licence packet, matching the civil identity record.",
+        "Scan Vehicle road licence supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Driving licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Drivers renew a driving licence Residents of Malta file this with Ministry for Transport, Infrastructure and Public Works."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Driving licence form must match the identity document Malta already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Driving licence at Ministry for Transport, Infrastructure and Public Works and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gozo",
+      "name": "Ministry for Gozo",
+      "icon": "Ship",
+      "description": "The Ministry for Gozo handles services that are delivered on Gozo rather than only from Valletta.",
+      "services": [
+        {
+          "name": "Gozo channel ticket query",
+          "description": "A resident asks about the Gozo Channel service Residents of Malta file this with Ministry for Gozo."
+        },
+        {
+          "name": "Gozo local permit",
+          "description": "An owner asks which permit is handled in Victoria Residents of Malta file this with Ministry for Gozo."
+        },
+        {
+          "name": "Gozo health appointment pointer",
+          "description": "A patient is pointed to the Gozo General Hospital desk Residents of Malta file this with Ministry for Gozo."
+        }
+      ],
+      "commonIssues": [
+        "In Malta, which counter accepts Gozo channel ticket query when the applicant lives outside the main city",
+        "A Gozo local permit file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Gozo health appointment pointer after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Gozo channel ticket query packet, matching the civil identity record.",
+        "Scan Gozo local permit supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Gozo channel ticket query",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident asks about the Gozo Channel service Residents of Malta file this with Ministry for Gozo."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Gozo channel ticket query form must match the identity document Malta already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Gozo channel ticket query at Ministry for Gozo and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
